@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserve ton appel avec Ewenn</title>
+<meta name="description" content="Ton premier 1K day en e-commerce, accompagné de A à Z. Réserve ton appel.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0b09; --card:#16140f; --line:#2a261d; --fg:#f4efe4; --muted:#a39b8a;
+    --amber:#f2a516; --amber-dk:#c98407;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--fg)}
+  body{font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;padding-inline:16px}
+  .wrap{max-width:760px;margin:0 auto;padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
+  .tag{font:700 12px/1 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+  h1{font:800 clamp(30px,7vw,46px)/1.05 Archivo,sans-serif;margin:10px 0 0;text-wrap:balance;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--amber)}
+  .sub{color:var(--muted);margin:12px 0 0;font-size:17px;max-width:60ch}
+  .video{position:relative;aspect-ratio:16/9;max-width:100%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .step{font:700 13px/1 Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+  .step b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--amber);color:#1a1205;font-size:13px}
+  .form{background:#fff;border-radius:14px;overflow:hidden;min-height:640px}
+  .form .iclosed-widget{width:100%;height:680px}
+  h2{font:800 26px/1.15 Archivo,sans-serif;margin:0;text-wrap:balance}
+  .proofs{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:640px){.proofs{grid-template-columns:1fr 1fr}}
+  .proof{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .proof img{display:block;width:100%;height:auto;background:#000}
+  .proof .cap{padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+  .proof .who{font:700 13px/1.2 Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
+  .proof .what{font-weight:600}
+  .proof.wide{grid-column:1/-1}
+  .tibo{display:grid;grid-template-columns:1fr;gap:2px;background:#000}
+  @media (min-width:640px){.tibo{grid-template-columns:1fr 1fr 1fr}}
+  .cta{display:block;text-align:center;background:var(--amber);color:#1a1205;font:800 17px/1 Archivo,sans-serif;padding:18px;border-radius:12px;text-decoration:none}
+  .cta:hover{background:var(--amber-dk)}
+  .legal{color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header>
+    <div class="tag">Ewenn Ecom · Accompagnement e-commerce</div>
+    <h1>Ton premier <em>1K day</em>, accompagné de A à Z.</h1>
+    <p class="sub">Réserve ton appel juste en dessous. On regarde ensemble où tu en es et si je peux t'aider.</p>
+  </header>
+
+  <section id="reserver" style="display:flex;flex-direction:column;gap:12px">
+    <div class="step"><b>1</b> Réserve ton appel gratuit</div>
+    <div class="form" id="form"></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <h2>Ce que font mes élèves</h2>
+    <div class="proofs">
+      <figure class="proof" style="margin:0">
+        <img src="../img/alexis_249.jpg" alt="Dashboard d'Alexis : 249,96 € de ventes en une journée" loading="lazy">
+        <figcaption class="cap"><span class="who">Alexis</span><span class="what">249,96 € de CA en une journée</span></figcaption>
+      </figure>
+      <figure class="proof" style="margin:0">
+        <img src="../img/clement_359.jpg" alt="Dashboard de Clément : 359,70 € de ventes en une journée" loading="lazy">
+        <figcaption class="cap"><span class="who">Clément</span><span class="what">359,70 € de CA en une journée</span></figcaption>
+      </figure>
+      <figure class="proof wide" style="margin:0">
+        <img src="../img/seni_13883.jpg" alt="Dashboard de Séni : 13 883 € de ventes en 16 jours" loading="lazy">
+        <figcaption class="cap"><span class="who">Séni</span><span class="what">13 883 € de CA en 16 jours</span></figcaption>
+      </figure>
+      <figure class="proof wide" style="margin:0">
+        <div class="tibo">
+          <img src="../img/tibo_2769_jour.jpg" alt="Tibo : 2 769 € de ventes en une journée" loading="lazy">
+          <img src="../img/tibo_49744_boutique1.jpg" alt="Tibo : 49 744 € de ventes sur sa première boutique" loading="lazy">
+          <img src="../img/tibo_22738_boutique2.jpg" alt="Tibo : 22 738 € de ventes sur sa deuxième boutique" loading="lazy">
+        </div>
+        <figcaption class="cap"><span class="who">Tibo, 20 ans, en BTS</span><span class="what">Première vente le 25/09, puis 72 482 € de CA en 2 mois sur 2 boutiques, record à 2 769 € en un jour</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <a class="cta" href="#reserver">Je réserve mon appel gratuit</a>
+  <p class="legal">Chiffres d'affaires réels d'élèves, avant coûts et publicité. Ce ne sont pas des promesses de gains : les résultats dépendent de ton travail.</p>
+
+</main>
+<script>
+  // Lien tracé par vidéo : ?v=<id de la vidéo YouTube> est transmis à iClosed en UTM.
+  (function(){
+    var q = new URLSearchParams(location.search);
+    var base = "https://app.iclosed.io/e/ewennecom/instagram";
+    var p = new URLSearchParams();
+    p.set("utm_source", q.get("utm_source") || "instagram");
+    p.set("utm_medium", q.get("utm_medium") || "page-appel");
+    var c = q.get("utm_campaign") || q.get("v");
+    if (c) p.set("utm_campaign", c);
+    var d = document.createElement("div");
+    d.className = "iclosed-widget";
+    d.setAttribute("data-url", base + "?" + p.toString());
+    d.setAttribute("title", "Appel découverte avec Ewenn");
+    d.style.width = "100%"; d.style.height = "680px";
+    document.getElementById("form").appendChild(d);
+    var s = document.createElement("script");
+    s.src = "https://app.iclosed.io/assets/widget.js"; s.async = true;
+    document.body.appendChild(s);
+  })();
+</script>
+</body>
+</html>
